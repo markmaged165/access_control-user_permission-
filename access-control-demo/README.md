@@ -287,11 +287,3 @@ Decisions are logged whether they were allowed or denied, so a "no" is still on 
 - Add a new permission called `hr_db` in `seed.sql`, and decide which role should get it.
 
 ---
-
-## Scope, honestly
-
-This is a teaching demo, not a production system. It uses one connection, prints to the console,
-and assumes PostgreSQL is on your machine with a trusted local login. A real system would add
-connection pooling, a lockout after repeated failures, TLS to the database, and a proper UI.
-The parts worth learning from, and the parts that do not change, are the hashing in
-`PasswordHasher` and the role to permission check in `PermissionChecker`.
